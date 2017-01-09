@@ -14,6 +14,6 @@ Attention
 You don't need to import module like below in your ViewController if you install Sharaku manually.
 
 ``` swift
-import "SHaraku"
+import "Sharaku"
 ```
 
