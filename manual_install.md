@@ -6,7 +6,7 @@
   - SHViewController.xib
   - Media.xcassets
 3. Open SHCollectionViewCell.xib and remove the module like below.
-![module_remove](https://github.com/makomori/Sharaku/manual.png)
+![module_remove](https://github.com/makomori/Sharaku/manualinstall.png)
 4. It's done!
 
 
